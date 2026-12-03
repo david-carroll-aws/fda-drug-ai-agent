@@ -65,7 +65,7 @@ def logged(fn):
         return result
     return wrapper
 
-TOOLS = [logged(get_drug_label), logged(get_adverse_events), logged(get_drug_recalls), logged(get_drug_approvals), logged(get_drug_interactions), logged(search_label_passages)]
+TOOLS = [logged(get_drug_label), logged(get_adverse_events), logged(get_drug_recalls), logged(get_drug_approvals), logged(get_drug_interactions)]
 
 def get_client():
     global _client
